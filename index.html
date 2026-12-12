@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenLesson — every lesson, every learner</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="logo">📖</div><div><h1>OpenLesson</h1>
+<p>Learning has no single doorway. Paste any lesson → plain-language check, large-print reader, listen aloud, hard-word glossary, and a tiny offline file. Free, no account, works without internet.</p></div></header>
+<main>
+<section class="card">
+<h2>1 · Paste a lesson</h2>
+<label>Title <input id="title" value="Why the sky is blue"></label>
+<label>Lesson text <textarea id="text" rows="7">Sunlight looks white, but it is made of many colours. When sunlight enters the air around Earth, tiny particles scatter the blue part of the light in all directions. Our eyes see this scattered blue light from everywhere in the sky, so the sky looks blue. At sunset, sunlight travels through more air. The blue light is scattered away before it reaches us, and we see orange and red instead. This is why the same sky can look blue at noon and red in the evening.</textarea></label>
+<button id="analyze">Analyse access</button>
+<button id="loadHard" class="ghost">Try a hard academic text</button>
+</section>
+<section class="card" id="report">
+<h2>2 · Access report</h2>
+<div class="stats">
+<div><b id="stEase">–</b><span>reading ease /100*</span></div>
+<div><b id="stWords">–</b><span>words</span></div>
+<div><b id="stSent">–</b><span>avg words / sentence</span></div>
+<div><b id="stMin">–</b><span>reading minutes</span></div>
+</div>
+<p id="level" class="level"></p>
+<ul id="checklist" class="checklist"></ul>
+<h3>Hard words to explain first</h3><p id="hard" class="chips"></p>
+<p class="note">*Flesch estimate for English; treat as a guide, not a grade.</p>
+</section>
+<section class="card">
+<h2>3 · Accessible reader</h2>
+<div class="controls">
+<button id="fontDown" class="ghost">A−</button><button id="fontUp" class="ghost">A+</button>
+<button id="contrast" class="ghost">High contrast</button>
+<button id="spacing" class="ghost">Wide spacing</button>
+<button id="speak">🔊 Listen</button><button id="stop" class="ghost">Stop</button>
+</div>
+<div id="reader" aria-live="polite"></div>
+</section>
+<section class="card">
+<h2>4 · Take it anywhere (low bandwidth, zero cost)</h2>
+<p>Export a tiny plain-text file: opens on any phone, prints on one page, shares over Bluetooth or WhatsApp without data-heavy apps.</p>
+<button id="exportBtn">⬇ Download lesson (.txt)</button>
+<button id="printBtn" class="ghost">🖨 Print large-print</button>
+</section>
+</main>
+<footer>OpenLesson · MIT · Built solo in Indonesia with an AI coding agent (disclosed) · Offline, no tracking.</footer>
+<script src="logic.js"></script><script src="app.js"></script>
+</body></html>
